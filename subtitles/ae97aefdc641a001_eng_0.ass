@@ -1,0 +1,143 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.22,0:00:10.22,Default,,0,0,0,,{\i1}[theme music playing]{\i0}
+Dialogue: 0,0:00:36.64,0:00:39.77,Default,,0,0,0,,{\i1}[man on radio] {\i0}<span style="style2">...is closed permanently.{\i0}\N<span style="style2">We've known that for some time now.{\i0}
+Dialogue: 0,0:00:40.56,0:00:42.56,Default,,0,0,0,,{\i1}[seagulls squawking]{\i0}
+Dialogue: 0,0:00:44.76,0:00:47.22,Default,,0,0,0,,{\i1}[man narrating] {\i0}<span style="style2">There had been{\i0}\N<span style="style2">a big storm the night before.{\i0}
+Dialogue: 0,0:00:47.31,0:00:50.44,Default,,0,0,0,,{\i1}And so, it was late morning{\i0}\N{\i1}before the town heard the first news{\i0}
+Dialogue: 0,0:00:50.51,0:00:54.14,Default,,0,0,0,,{\i1}of the arrival after it had been spotted{\i0}\N{\i1}by local fishermen.{\i0}
+Dialogue: 0,0:00:54.22,0:00:55.22,Default,,0,0,0,,{\i1}[indistinct chatter]{\i0}
+Dialogue: 0,0:00:55.31,0:00:58.94,Default,,0,0,0,,{\i1}Being scientists, my colleagues and I,{\i0}\N{\i1}of course, discounted the first reports{\i0}
+Dialogue: 0,0:00:59.01,0:01:01.80,Default,,0,0,0,,{\i1}as exaggerations or a trick of the light.{\i0}
+Dialogue: 0,0:01:02.76,0:01:06.34,Default,,0,0,0,,{\i1}But as ever more eyewitnesses{\i0}\N{\i1}returned from the beach,{\i0}
+Dialogue: 0,0:01:06.43,0:01:09.14,Default,,0,0,0,,{\i1}we finally decided to investigate{\i0}\N{\i1}for ourselves.{\i0}
+Dialogue: 0,0:01:09.97,0:01:12.80,Default,,0,0,0,,{\i1}Come on, then, Steven.{\i0}\N{\i1}No time to waste gawking.{\i0}
+Dialogue: 0,0:01:13.72,0:01:15.18,Default,,0,0,0,,{\i1}Right behind you.{\i0}
+Dialogue: 0,0:01:15.26,0:01:16.68,Default,,0,0,0,,{\i1}[indistinct chatter]{\i0}
+Dialogue: 0,0:01:16.76,0:01:19.43,Default,,0,0,0,,{\i1}[man] He must displace at least 60 tons.{\i0}
+Dialogue: 0,0:01:19.51,0:01:23.30,Default,,0,0,0,,{\i1}[woman] I'd say closer to 80.{\i0}\N{\i1}The bones alone must weigh 30 tons.{\i0}
+Dialogue: 0,0:01:24.26,0:01:26.64,Default,,0,0,0,,{\i1}[Steven]{\i0}\N<span style="style2">The vast proportions of his features{\i0}
+Dialogue: 0,0:01:26.72,0:01:29.68,Default,,0,0,0,,{\i1}made it impossible to assess{\i0}\N{\i1}the age of the giant,{\i0}
+Dialogue: 0,0:01:29.76,0:01:32.26,Default,,0,0,0,,{\i1}but his classically modeled mouth and nose{\i0}
+Dialogue: 0,0:01:32.35,0:01:36.48,Default,,0,0,0,,{\i1}suggest he had been a young man{\i0}\N{\i1}of discreet and modest temper.{\i0}
+Dialogue: 0,0:01:39.39,0:01:41.39,Default,,0,0,0,,{\i1}[waves crashing]{\i0}
+Dialogue: 0,0:01:42.51,0:01:46.01,Default,,0,0,0,,{\i1}It was a noble face,{\i0}\N{\i1}possessed of an ornate charm{\i0}
+Dialogue: 0,0:01:46.10,0:01:49.48,Default,,0,0,0,,{\i1}that belied{\i0}\N{\i1}the brutish power of the giant's physique.{\i0}
+Dialogue: 0,0:01:54.56,0:01:57.14,Default,,0,0,0,,{\i1}His magnificent Homeric stature{\i0}
+Dialogue: 0,0:01:57.22,0:02:00.43,Default,,0,0,0,,{\i1}offered a more authentic example{\i0}\N{\i1}of a drownedArgonaut{\i0}
+Dialogue: 0,0:02:00.51,0:02:02.51,Default,,0,0,0,,{\i1}or a hero from{\i0}<span style="style1"> The Odyssey{\i0}
+Dialogue: 0,0:02:02.60,0:02:06.85,Default,,0,0,0,,{\i1}than the conventional human-sized{\i0}\N{\i1}portraitspreviously in my mind.{\i0}
+Dialogue: 0,0:02:17.85,0:02:22.81,Default,,0,0,0,,{\i1}What I found so fascinating{\i0}\N{\i1}was partly his immense scale, of course,{\i0}
+Dialogue: 0,0:02:22.89,0:02:27.89,Default,,0,0,0,,{\i1}but above all, it was simply{\i0}\N{\i1}the categorical fact of his existence.{\i0}
+Dialogue: 0,0:02:27.97,0:02:31.22,Default,,0,0,0,,{\i1}Whatever else in our lives{\i0}\N{\i1}might be open to doubt,{\i0}
+Dialogue: 0,0:02:31.31,0:02:35.48,Default,,0,0,0,,{\i1}this giant existed in an absolute sense...{\i0}
+Dialogue: 0,0:02:36.35,0:02:39.77,Default,,0,0,0,,{\i1}providing us a glimpse{\i0}\N{\i1}into a world of similar absolutes{\i0}
+Dialogue: 0,0:02:39.85,0:02:45.52,Default,,0,0,0,,{\i1}in which we spectators on the beach{\i0}\N{\i1}were such imperfect and puny copies.{\i0}
+Dialogue: 0,0:02:47.85,0:02:49.23,Default,,0,0,0,,{\i1}Say, look over there.{\i0}
+Dialogue: 0,0:02:50.93,0:02:52.76,Default,,0,0,0,,{\i1}[cheering]{\i0}
+Dialogue: 0,0:02:54.93,0:02:56.47,Default,,0,0,0,,{\i1}Who is that? Come on.{\i0}
+Dialogue: 0,0:03:10.26,0:03:12.55,Default,,0,0,0,,{\i1}[woman 1] Oh, it's rubbery.{\i0}
+Dialogue: 0,0:03:31.39,0:03:33.52,Default,,0,0,0,,{\i1}-[woman 2] How is it up there?{\i0}\N{\i1}-[laughing]{\i0}
+Dialogue: 0,0:03:35.97,0:03:37.47,Default,,0,0,0,,{\i1}[woman 2] Is it funny?{\i0}
+Dialogue: 0,0:03:38.85,0:03:41.02,Default,,0,0,0,,{\i1}Teddy, you bastard, I nearly fell.{\i0}
+Dialogue: 0,0:03:41.10,0:03:42.89,Default,,0,0,0,,{\i1}You looked so scared.{\i0}
+Dialogue: 0,0:03:45.10,0:03:48.18,Default,,0,0,0,,{\i1}From a distance,{\i0}\N{\i1}it looked as if he was merely asleep{\i0}
+Dialogue: 0,0:03:48.26,0:03:51.59,Default,,0,0,0,,{\i1}and could, at any moment,{\i0}\N{\i1}clap his heels together{\i0}
+Dialogue: 0,0:03:51.68,0:03:56.51,Default,,0,0,0,,{\i1}and crush the miniscule replicas{\i0}\N{\i1}of himself that swarmed around him.{\i0}
+Dialogue: 0,0:04:03.97,0:04:05.55,Default,,0,0,0,,{\i1}But as time passed,{\i0}
+Dialogue: 0,0:04:05.64,0:04:09.72,Default,,0,0,0,,{\i1}the magical spell{\i0}\N{\i1}cast by the giant began to dissipate.{\i0}
+Dialogue: 0,0:04:11.31,0:04:13.98,Default,,0,0,0,,{\i1}We'd best get back to town.{\i0}\N{\i1}It'll be dark soon.{\i0}
+Dialogue: 0,0:04:14.06,0:04:16.44,Default,,0,0,0,,{\i1}Yeah. I suppose you're right.{\i0}
+Dialogue: 0,0:04:19.18,0:04:21.18,Default,,0,0,0,,{\i1}[crowd cheering]{\i0}
+Dialogue: 0,0:04:24.43,0:04:27.85,Default,,0,0,0,,{\i1}Three days passed{\i0}\N{\i1}before my next visit to the beach.{\i0}
+Dialogue: 0,0:04:33.06,0:04:35.64,Default,,0,0,0,,{\i1}Sensing a particular interest{\i0}\N{\i1}in the giant,{\i0}
+Dialogue: 0,0:04:35.72,0:04:38.39,Default,,0,0,0,,{\i1}my associates at the institute{\i0}\N{\i1}delegated the task{\i0}
+Dialogue: 0,0:04:38.47,0:04:40.85,Default,,0,0,0,,{\i1}of keeping{\i0}\N{\i1}the giant under observation to me.{\i0}
+Dialogue: 0,0:04:41.76,0:04:45.30,Default,,0,0,0,,{\i1}There was nothing morbid{\i0}\N{\i1}about this because, for all intents,{\i0}
+Dialogue: 0,0:04:45.39,0:04:47.72,Default,,0,0,0,,{\i1}the giant was still alive for me.{\i0}
+Dialogue: 0,0:04:49.10,0:04:52.73,Default,,0,0,0,,{\i1}Indeed, more alive{\i0}\N{\i1}than many of the people around me.{\i0}
+Dialogue: 0,0:04:53.60,0:04:54.77,Default,,0,0,0,,{\i1}[barks]{\i0}
+Dialogue: 0,0:04:54.85,0:04:56.27,Default,,0,0,0,,{\i1}[laughing]{\i0}
+Dialogue: 0,0:04:57.76,0:04:59.22,Default,,0,0,0,,{\i1}[screams]{\i0}
+Dialogue: 0,0:05:00.97,0:05:02.97,Default,,0,0,0,,{\i1}[worker 1]{\i0}\N{\i1}No, it's not. This bastard's big.{\i0}
+Dialogue: 0,0:05:03.64,0:05:07.68,Default,,0,0,0,,{\i1}If the butchers start here,{\i0}\N{\i1}we can soon get access to the thigh bone.{\i0}
+Dialogue: 0,0:05:08.31,0:05:10.39,Default,,0,0,0,,{\i1}And we can work our way up to the hip.{\i0}
+Dialogue: 0,0:05:10.47,0:05:12.60,Default,,0,0,0,,{\i1}[worker 2] Going to be some overtime,{\i0}\N{\i1}getting this done.{\i0}
+Dialogue: 0,0:05:15.47,0:05:16.93,Default,,0,0,0,,{\i1}[Steven] {\i0}<span style="style2">The following day,{\i0}
+Dialogue: 0,0:05:17.01,0:05:20.01,Default,,0,0,0,,{\i1}I deliberately postponed my visit{\i0}\N{\i1}until late afternoon,{\i0}
+Dialogue: 0,0:05:20.10,0:05:23.02,Default,,0,0,0,,{\i1}hoping that I'd find{\i0}\N{\i1}fewer people on the beach.{\i0}
+Dialogue: 0,0:05:31.01,0:05:35.51,Default,,0,0,0,,{\i1}Prolonged immersion in seawater{\i0}\N{\i1}and the tumefaction of his tissues{\i0}
+Dialogue: 0,0:05:35.60,0:05:38.31,Default,,0,0,0,,{\i1}had given the face a less youthful look.{\i0}
+Dialogue: 0,0:05:38.39,0:05:42.43,Default,,0,0,0,,{\i1}His features now had{\i0}\N{\i1}an appearance of well-fed maturity,{\i0}
+Dialogue: 0,0:05:42.51,0:05:45.05,Default,,0,0,0,,{\i1}hinting at the growing corruption to come.{\i0}
+Dialogue: 0,0:05:46.56,0:05:47.56,Default,,0,0,0,,{\i1}[seagulls squawking]{\i0}
+Dialogue: 0,0:05:47.64,0:05:52.35,Default,,0,0,0,,{\i1}This was the beginning of his surrender{\i0}\N{\i1}to that all-demanding system of time,{\i0}
+Dialogue: 0,0:05:52.43,0:05:55.51,Default,,0,0,0,,{\i1}in which{\i0}\N{\i1}the rest of humanity found itself.{\i0}
+Dialogue: 0,0:05:56.85,0:05:59.31,Default,,0,0,0,,{\i1}However repellent it may seem,{\i0}
+Dialogue: 0,0:05:59.39,0:06:04.47,Default,,0,0,0,,{\i1}this ceaseless metamorphosis,{\i0}\N{\i1}this visible life-in-death,{\i0}
+Dialogue: 0,0:06:04.56,0:06:08.27,Default,,0,0,0,,{\i1}is what gave me the courage{\i0}\N{\i1}to finally set foot on his corpse.{\i0}
+Dialogue: 0,0:06:12.14,0:06:14.14,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
+Dialogue: 0,0:06:39.97,0:06:45.60,Default,,0,0,0,,{\i1}This new perspective made me more aware{\i0}\N{\i1}of the last physical agonies of the giant.{\i0}
+Dialogue: 0,0:06:45.68,0:06:49.51,Default,,0,0,0,,{\i1}No less painful{\i0}\N{\i1}for his unawareness of them.{\i0}
+Dialogue: 0,0:06:57.39,0:06:59.97,Default,,0,0,0,,{\i1}In the end, his face had been transformed{\i0}
+Dialogue: 0,0:07:00.06,0:07:03.19,Default,,0,0,0,,{\i1}into a mask of exhaustion{\i0}\N{\i1}and helplessness.{\i0}
+Dialogue: 0,0:07:05.89,0:07:08.43,Default,,0,0,0,,{\i1}Caught in that same twisting whirlpool{\i0}
+Dialogue: 0,0:07:08.51,0:07:11.55,Default,,0,0,0,,{\i1}for which{\i0}\N{\i1}all our finite lives are destined.{\i0}
+Dialogue: 0,0:07:14.72,0:07:18.68,Default,,0,0,0,,{\i1}And his suffering was made{\i0}\N{\i1}all the more tragic by the isolation{\i0}
+Dialogue: 0,0:07:18.76,0:07:20.47,Default,,0,0,0,,{\i1}in which he endured it.{\i0}
+Dialogue: 0,0:07:20.56,0:07:24.44,Default,,0,0,0,,{\i1}Cast like an abandoned ship{\i0}\N{\i1}upon the empty shore.{\i0}
+Dialogue: 0,0:07:30.01,0:07:33.97,Default,,0,0,0,,{\i1}The amputation was but the first{\i0}\N{\i1}of a series of depredations.{\i0}
+Dialogue: 0,0:07:35.26,0:07:36.80,Default,,0,0,0,,{\i1}Two days had passed,{\i0}
+Dialogue: 0,0:07:36.89,0:07:39.18,Default,,0,0,0,,{\i1}while I struggled to overcome{\i0}\N{\i1}my reluctance{\i0}
+Dialogue: 0,0:07:39.26,0:07:42.26,Default,,0,0,0,,{\i1}to witness the end{\i0}\N{\i1}of this magnificent illusion.{\i0}
+Dialogue: 0,0:07:48.64,0:07:50.43,Default,,0,0,0,,{\i1}Despite his immense size,{\i0}
+Dialogue: 0,0:07:50.51,0:07:55.47,Default,,0,0,0,,{\i1}these insults to the giant's body{\i0}\N{\i1}made him appear more human to me.{\i0}
+Dialogue: 0,0:07:55.97,0:07:57.18,Default,,0,0,0,,{\i1}More vulnerable.{\i0}
+Dialogue: 0,0:07:58.22,0:08:02.43,Default,,0,0,0,,{\i1}But that weakness has released{\i0}\N{\i1}a sudden flood of repressed spite,{\i0}
+Dialogue: 0,0:08:02.51,0:08:07.39,Default,,0,0,0,,{\an8}{\i1}encouraging the mutilation of the colossus{\i0}\N{\i1}by the tiny creatures around it.{\i0}
+Dialogue: 0,0:08:12.47,0:08:14.60,Default,,0,0,0,,{\i1}When I visited the beach{\i0}\N{\i1}the following day,{\i0}
+Dialogue: 0,0:08:14.68,0:08:19.35,Default,,0,0,0,,{\i1}I found, almost with relief,{\i0}\N{\i1}that the head had been removed.{\i0}
+Dialogue: 0,0:08:27.47,0:08:30.85,Default,,0,0,0,,{\i1}Some weeks had lapsed{\i0}\N{\i1}before my next journey to the beach.{\i0}
+Dialogue: 0,0:08:30.93,0:08:35.01,Default,,0,0,0,,{\i1}And by then, any human likeness{\i0}\N{\i1}held by the giant had vanished.{\i0}
+Dialogue: 0,0:08:35.81,0:08:37.10,Default,,0,0,0,,{\i1}Evening, mate.{\i0}
+Dialogue: 0,0:08:43.60,0:08:47.52,Default,,0,0,0,,{\i1}And with the loss of those{\i0}\N{\i1}few remaining traces of personality{\i0}
+Dialogue: 0,0:08:47.60,0:08:50.14,Default,,0,0,0,,{\i1}that had clung tenuously to the figure,{\i0}
+Dialogue: 0,0:08:50.22,0:08:54.43,Default,,0,0,0,,{\i1}the interest of the spectators had,{\i0}\N{\i1}at last, expired.{\i0}
+Dialogue: 0,0:09:08.35,0:09:12.73,Default,,0,0,0,,{\i1}Months later, after the giant's arrival{\i0}\N{\i1}had been generally forgotten,{\i0}
+Dialogue: 0,0:09:12.81,0:09:17.64,Default,,0,0,0,,{\i1}various pieces of the body{\i0}\N{\i1}began to reappear around town.{\i0}
+Dialogue: 0,0:09:25.01,0:09:27.22,Default,,0,0,0,,{\i1}Most of those remains were bones.{\i0}
+Dialogue: 0,0:09:28.56,0:09:33.89,Default,,0,0,0,,{\i1}These mighty yet disembodied fragments{\i0}\N{\i1}seem to better convey the essence{\i0}
+Dialogue: 0,0:09:33.97,0:09:35.60,Default,,0,0,0,,{\i1}of the giant's magnificence{\i0}
+Dialogue: 0,0:09:35.68,0:09:38.93,Default,,0,0,0,,{\i1}than my last memories{\i0}\N{\i1}of his bloated appendages.{\i0}
+Dialogue: 0,0:09:39.68,0:09:40.97,Default,,0,0,0,,{\i1}[engine revs]{\i0}
+Dialogue: 0,0:09:41.06,0:09:42.73,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
+Dialogue: 0,0:09:42.81,0:09:46.06,Default,,0,0,0,,{\i1}I have no doubt{\i0}\N{\i1}that if I search the town's pubs,{\i0}
+Dialogue: 0,0:09:46.14,0:09:51.52,Default,,0,0,0,,{\i1}hotels, and eateries, I'd also find{\i0}\N{\i1}the mummified nose or ears of the giant{\i0}
+Dialogue: 0,0:09:51.60,0:09:54.27,Default,,0,0,0,,{\i1}hanging on walls and fireplaces.{\i0}
+Dialogue: 0,0:09:55.31,0:09:57.27,Default,,0,0,0,,{\i1}[male attendant] Tickets, get them here!{\i0}
+Dialogue: 0,0:09:57.35,0:10:00.98,Default,,0,0,0,,{\i1}Oi! Get out of here.{\i0}\N{\i1}You wanna look, you pay for it.{\i0}
+Dialogue: 0,0:10:01.51,0:10:03.64,Default,,0,0,0,,{\i1}As for the immense pizzle,{\i0}
+Dialogue: 0,0:10:03.72,0:10:07.30,Default,,0,0,0,,{\i1}this ends its days{\i0}\N{\i1}in the freak museum of a small circus,{\i0}
+Dialogue: 0,0:10:07.39,0:10:10.22,Default,,0,0,0,,{\i1}which travels up and down{\i0}\N{\i1}the northwest coast.{\i0}
+Dialogue: 0,0:10:11.10,0:10:13.43,Default,,0,0,0,,{\i1}That monumental apparatus,{\i0}
+Dialogue: 0,0:10:13.51,0:10:16.80,Default,,0,0,0,,{\i1}stunning in its proportions{\i0}\N{\i1}and once potency,{\i0}
+Dialogue: 0,0:10:16.89,0:10:19.89,Default,,0,0,0,,{\i1}occupies a complete tent to itself,{\i0}
+Dialogue: 0,0:10:19.97,0:10:23.72,Default,,0,0,0,,{\i1}though, sadly,{\i0}\N{\i1}it is mislabeled as belonging to a whale.{\i0}
+Dialogue: 0,0:10:28.68,0:10:33.14,Default,,0,0,0,,{\i1}Even those who came and saw the giant{\i0}\N{\i1}after the storm now remember him,{\i0}
+Dialogue: 0,0:10:33.22,0:10:36.64,Default,,0,0,0,,{\i1}if at all, as merely a large sea beast.{\i0}
+Dialogue: 0,0:10:38.06,0:10:40.64,Default,,0,0,0,,{\i1}But the giant is still alive for me.{\i0}
+Dialogue: 0,0:10:41.47,0:10:43.76,Default,,0,0,0,,{\i1}I often dream of his resurrection.{\i0}
+Dialogue: 0,0:10:44.26,0:10:47.64,Default,,0,0,0,,{\i1}A colossus{\i0}\N{\i1}striding through the streets of town,{\i0}
+Dialogue: 0,0:10:47.72,0:10:52.64,Default,,0,0,0,,{\i1}picking up the fragments of himself{\i0}\N{\i1}on his return journey to the sea.{\i0}
+Dialogue: 0,0:11:18.10,0:11:20.06,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
